@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/001-create-courses.yaml
+  - include:
+      file: db/changelog/002-seed-courses.yaml
+  - include:
+      file: db/changelog/003-seed-more-courses.yaml
+  - include:
+      file: db/changelog/004-create-view-courses-big.yaml
+  - include:
+      file: db/changelog/005-create-function-count-by-instructor.yaml

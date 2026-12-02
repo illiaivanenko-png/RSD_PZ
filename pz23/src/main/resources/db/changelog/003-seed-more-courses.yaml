@@ -1,0 +1,51 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-seed-more-courses
+      author: ivanenko
+      changes:
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 21}
+              - column: {name: title, value: "Паралельне програмування"}
+              - column: {name: instructor, value: "Kovalenko O."}
+              - column: {name: credits, valueNumeric: 6}
+              - column: {name: description, value: "Курс «Паралельне програмування» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 22}
+              - column: {name: title, value: "UX-дизайн для розробників"}
+              - column: {name: instructor, value: "Shevchenko I."}
+              - column: {name: credits, valueNumeric: 5}
+              - column: {name: description, value: "Курс «UX-дизайн для розробників» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 23}
+              - column: {name: title, value: "Управління IT-проєктами"}
+              - column: {name: instructor, value: "Melnyk T."}
+              - column: {name: credits, valueNumeric: 4}
+              - column: {name: description, value: "Курс «Управління IT-проєктами» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 24}
+              - column: {name: title, value: "Математична логіка"}
+              - column: {name: instructor, value: "Bondar N."}
+              - column: {name: credits, valueNumeric: 3}
+              - column: {name: description, value: "Курс «Математична логіка» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 25}
+              - column: {name: title, value: "Дискретна математика"}
+              - column: {name: instructor, value: "Tkachenko V."}
+              - column: {name: credits, valueNumeric: 6}
+              - column: {name: description, value: "Курс «Дискретна математика» для студентів другого курсу"}
+  - changeSet:
+      id: 003-seed-more-courses-restart-id
+      author: ivanenko
+      changes:
+        - sql:
+            sql: ALTER TABLE courses ALTER COLUMN id RESTART WITH 26

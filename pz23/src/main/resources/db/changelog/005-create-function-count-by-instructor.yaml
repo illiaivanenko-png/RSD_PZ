@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: 005-create-function-count-by-instructor
+      author: ivanenko
+      changes:
+        - sql:
+            splitStatements: false
+            sql: |
+              CREATE OR REPLACE FUNCTION count_courses_by_instructor(p_instructor VARCHAR)
+              RETURNS BIGINT AS $$
+                SELECT COUNT(*) FROM courses WHERE instructor = p_instructor
+              $$ LANGUAGE sql

@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: 004-create-view-courses-big
+      author: ivanenko
+      changes:
+        - createView:
+            viewName: courses_big
+            selectQuery: SELECT id, title, instructor, credits, description FROM courses WHERE credits >= 5

@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: course-postgres
+    environment:
+      POSTGRES_DB: coursedb
+      POSTGRES_USER: course
+      POSTGRES_PASSWORD: course
+    ports:
+      - "5432:5432"
+    volumes:
+      - course-pgdata:/var/lib/postgresql/data
+
+volumes:
+  course-pgdata:

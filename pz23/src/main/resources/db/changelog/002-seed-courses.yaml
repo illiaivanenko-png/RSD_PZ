@@ -1,0 +1,171 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-seed-courses
+      author: ivanenko
+      changes:
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 1}
+              - column: {name: title, value: "Основи Java"}
+              - column: {name: instructor, value: "Kovalenko O."}
+              - column: {name: credits, valueNumeric: 6}
+              - column: {name: description, value: "Курс «Основи Java» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 2}
+              - column: {name: title, value: "Spring Boot для початківців"}
+              - column: {name: instructor, value: "Shevchenko I."}
+              - column: {name: credits, valueNumeric: 5}
+              - column: {name: description, value: "Курс «Spring Boot для початківців» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 3}
+              - column: {name: title, value: "Алгоритми та структури даних"}
+              - column: {name: instructor, value: "Melnyk T."}
+              - column: {name: credits, valueNumeric: 4}
+              - column: {name: description, value: "Курс «Алгоритми та структури даних» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 4}
+              - column: {name: title, value: "Бази даних і SQL"}
+              - column: {name: instructor, value: "Bondar N."}
+              - column: {name: credits, valueNumeric: 3}
+              - column: {name: description, value: "Курс «Бази даних і SQL» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 5}
+              - column: {name: title, value: "Вебтехнології"}
+              - column: {name: instructor, value: "Tkachenko V."}
+              - column: {name: credits, valueNumeric: 6}
+              - column: {name: description, value: "Курс «Вебтехнології» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 6}
+              - column: {name: title, value: "Операційні системи"}
+              - column: {name: instructor, value: "Kovalenko O."}
+              - column: {name: credits, valueNumeric: 5}
+              - column: {name: description, value: "Курс «Операційні системи» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 7}
+              - column: {name: title, value: "Комп'ютерні мережі"}
+              - column: {name: instructor, value: "Shevchenko I."}
+              - column: {name: credits, valueNumeric: 4}
+              - column: {name: description, value: "Курс «Комп'ютерні мережі» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 8}
+              - column: {name: title, value: "Тестування програмного забезпечення"}
+              - column: {name: instructor, value: "Melnyk T."}
+              - column: {name: credits, valueNumeric: 3}
+              - column: {name: description, value: "Курс «Тестування програмного забезпечення» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 9}
+              - column: {name: title, value: "Docker та контейнеризація"}
+              - column: {name: instructor, value: "Bondar N."}
+              - column: {name: credits, valueNumeric: 6}
+              - column: {name: description, value: "Курс «Docker та контейнеризація» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 10}
+              - column: {name: title, value: "Git і командна робота"}
+              - column: {name: instructor, value: "Tkachenko V."}
+              - column: {name: credits, valueNumeric: 5}
+              - column: {name: description, value: "Курс «Git і командна робота» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 11}
+              - column: {name: title, value: "Об'єктно-орієнтоване програмування"}
+              - column: {name: instructor, value: "Kovalenko O."}
+              - column: {name: credits, valueNumeric: 4}
+              - column: {name: description, value: "Курс «Об'єктно-орієнтоване програмування» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 12}
+              - column: {name: title, value: "Проєктування архітектури ПЗ"}
+              - column: {name: instructor, value: "Shevchenko I."}
+              - column: {name: credits, valueNumeric: 3}
+              - column: {name: description, value: "Курс «Проєктування архітектури ПЗ» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 13}
+              - column: {name: title, value: "Основи Python"}
+              - column: {name: instructor, value: "Melnyk T."}
+              - column: {name: credits, valueNumeric: 6}
+              - column: {name: description, value: "Курс «Основи Python» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 14}
+              - column: {name: title, value: "Аналіз даних"}
+              - column: {name: instructor, value: "Bondar N."}
+              - column: {name: credits, valueNumeric: 5}
+              - column: {name: description, value: "Курс «Аналіз даних» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 15}
+              - column: {name: title, value: "Кібербезпека"}
+              - column: {name: instructor, value: "Tkachenko V."}
+              - column: {name: credits, valueNumeric: 4}
+              - column: {name: description, value: "Курс «Кібербезпека» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 16}
+              - column: {name: title, value: "Мікросервісна архітектура"}
+              - column: {name: instructor, value: "Kovalenko O."}
+              - column: {name: credits, valueNumeric: 3}
+              - column: {name: description, value: "Курс «Мікросервісна архітектура» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 17}
+              - column: {name: title, value: "Функціональне програмування"}
+              - column: {name: instructor, value: "Shevchenko I."}
+              - column: {name: credits, valueNumeric: 6}
+              - column: {name: description, value: "Курс «Функціональне програмування» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 18}
+              - column: {name: title, value: "Основи DevOps"}
+              - column: {name: instructor, value: "Melnyk T."}
+              - column: {name: credits, valueNumeric: 5}
+              - column: {name: description, value: "Курс «Основи DevOps» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 19}
+              - column: {name: title, value: "Хмарні технології"}
+              - column: {name: instructor, value: "Bondar N."}
+              - column: {name: credits, valueNumeric: 4}
+              - column: {name: description, value: "Курс «Хмарні технології» для студентів другого курсу"}
+        - insert:
+            tableName: courses
+            columns:
+              - column: {name: id, valueNumeric: 20}
+              - column: {name: title, value: "Машинне навчання"}
+              - column: {name: instructor, value: "Tkachenko V."}
+              - column: {name: credits, valueNumeric: 3}
+              - column: {name: description, value: "Курс «Машинне навчання» для студентів другого курсу"}
+  - changeSet:
+      id: 002-seed-courses-restart-id
+      author: ivanenko
+      changes:
+        - sql:
+            sql: ALTER TABLE courses ALTER COLUMN id RESTART WITH 21
