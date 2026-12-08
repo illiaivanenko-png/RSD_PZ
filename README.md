@@ -1,12 +1,36 @@
-# Complact_for_ivanenko — магазин відеоігор (backend)
+# Практичне заняття 1.3 — CRUD власної сутності
 
-Самостійні роботи до занять 1.1 та 1.2 (`lessons/gz11-first-endpoints`, `lessons/gz12-crud`).
-Предметна область — **магазин відеоігор**, сутність `Game`
-(поля: `title`, `developer`, `price`, `releaseYear`, `platform`, `ageRating`, `coverUrl`, `description`).
+**Виконав:** Іваненко Ілля, група 231 нг
+**Предметна область:** навчальні курси — `Course` (`id`, `title`, `instructor`, `credits`, `level`, `description`)
 
-| Папка | Завдання | Ендпоінти |
-|---|---|---|
-| `pz11/` | ПЗ 1.1 — два ендпоінти читання | `GET /api/games`, `GET /api/games/{id}` |
-| `pz12/` | ПЗ 1.2 — повний CRUD + фільтр | + `?platform=`, `POST`, `PUT /{id}`, `DELETE /{id}` |
+## Запуск (Java 21)
 
-Стек: Spring Boot 3.4.13, Java 21, Maven. Запуск: `cd pz11` (або `pz12`) → `./mvnw spring-boot:run`.
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+## Ендпоінти
+
+| Метод | URL | Успіх | Помилки |
+|-------|-----|-------|---------|
+| GET | `/api/courses` (фільтр `?level=`) | 200 | — |
+| GET | `/api/courses/{id}` | 200 | 404 |
+| POST | `/api/courses` | 201 + `Location` | 400 |
+| PUT | `/api/courses/{id}` | 200 | 400, 404 |
+| DELETE | `/api/courses/{id}` | 204 | 404 |
+
+## Структура
+
+```
+ua.ivanenko.course
+├── domain/        Course
+├── web/           CourseController
+│   └── dto/       CourseCardDto, CourseDetailDto, CourseRequest
+├── service/       CourseService, CourseServiceImpl
+│   └── mapper/    CourseMapper
+├── repository/    CourseRepository, InMemoryCourseRepository
+├── exception/     CourseNotFoundException (@ResponseStatus 404)
+└── seed/          CourseSeeder
+```
+
+Приклади curl на всі операції — у [`requests.md`](requests.md).
